@@ -1,0 +1,6 @@
+* text=auto
+*.py text
+*.ts text
+*.tsx text
+*.json text
+*.md text
